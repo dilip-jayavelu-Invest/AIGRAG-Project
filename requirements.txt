@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-openai
+langgraph
+openai
+faiss-cpu
+pydantic
+python-dotenv
+streamlit 
+pypdf
+pyspark==3.4.1
+PyPDF2==3.0.0
+numpy

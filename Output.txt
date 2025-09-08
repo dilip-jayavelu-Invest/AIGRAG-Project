@@ -1,0 +1,45 @@
+original issue price per share for 2019: 10.15
+original issue price per share for 2018: 4.82to10.15 per share
+original issue price per share for 2017: $28.355 per share
+original issue price per share for 2016: $68 per share
+original issue price per share for 2015: $68 per share
+
+
+deferred tax assets 2019: $789.6 million
+
+employees, shareholders, hosts, guests, and the communities in which they live
+
+
+
+Retrieval augmented generation is the foundation of many Generative AI solutions. One are in which it is
+particularly important is for document ingestion and extraction where the system needs to retrieve the
+most relevant information and present this to the LLM with instructions on how to extract the desired data.
+Your task will be to build a retrieval augmented pipeline and successfully extract relevant data from
+source documents.
+Task
+1. Choose 2 numeric and 1 categorical variable to extract from the source documents.  
+2. Build a ground truth dataset w/ 5 observations per variable (15 in total).
+3. Build a solution to retrieve the relevant pages from the source document.
+4. Build a solution to extract the relevant variables from the source document.
+5. Result: Should be a dataset that contains the extracted values and ground truth values.
+
+*Note: ground truth and retrieval should only be from one document. Your task is to successfully
+retrieve data from the pages where the desired attributes reside and use the LLM to extract it.
+Constraints
+ Company: Choose one  
+ Filing type 
+ Dataset: IEDGAR SEC filings (public data) -
+ Source: https://huggingface.co/datasets/eloukas/edgar-corpus
+ Language: Python
+ Implementation: Pyspark
+ Submission: Github repository containing code, data, results
+
+Guidelines:
+- If the question ask for a value, return only the numeric value and its unit (e.g., "100 million", "5.2%").
+- If the question asks for a code, return the code exactly as shown.
+- If the questions as for a description, return the exact description text.
+- If multiple years are mentioned, return each year with its value in tabular format.
+- Do not add assumptions.
+
+Answer (only the value. if there is no value then share context)
+
